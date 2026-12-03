@@ -82,6 +82,30 @@ td { padding: 12px 16px; border-bottom: 1px solid var(--vida-borda); }
 
 @media (min-width: 640px) {          /* daqui para cima, três colunas */
   .lista-especialidades { grid-template-columns: repeat(3, 1fr); }
+
+  .card-especialidade {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-especialidade:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+input:focus,
+select:focus {
+  outline: 3px solid #C84B31; /* onde estou digitando */
+}
+
+.agenda tr:nth-child(even) {
+  background: #F5F5F5; /* zebra na tabela */
+}
+
+label.obrigatorio::after {
+  content: " *";
+  color: #C84B31; /* marca visual do required */
+}
+
 }
 footer {
   background-color: var(--vida-texto);
@@ -89,3 +113,5 @@ footer {
   padding: 24px 32px;
   margin-top: 40px;
 }
+
+
